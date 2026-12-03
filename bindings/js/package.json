@@ -1,0 +1,8 @@
+{
+  "name": "opensigns",
+  "version": "0.0.0",
+  "description": "An open-source AI toolkit for text-to-sign language translation.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs"
+}
